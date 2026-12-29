@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.vercel
+raw-videos-backup
+.env
+.env.*
+website.md
+panduan-banner-proyek.md
+*.log

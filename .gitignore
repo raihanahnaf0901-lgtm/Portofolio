@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vercel/
+raw-videos-backup/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+
+.vercel
+.env*

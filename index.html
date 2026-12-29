@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mukhammad Raihan Ahnaf | Web, Mobile &amp; Backend Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="CV dan portofolio Mukhammad Raihan Ahnaf, siswa Kelas XII Rekayasa Perangkat Lunak (RPL) SMKN 1 Dukuhturi. Pengembang Web, Mobile Android, Backend API, dan peraih medali nasional KSI-HP serta OSN-AT 2025."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mukhammad Raihan Ahnaf | Web, Mobile &amp; Backend Developer" />
+    <meta
+      property="og:description"
+      content="CV dan portofolio Mukhammad Raihan Ahnaf, siswa Kelas XII RPL SMKN 1 Dukuhturi. Proyek Aplikasi Rainara, SINTAS, E-Voting OSIS, dan prestasi olimpiade nasional 2025."
+    />
+    <meta name="theme-color" content="#EEF2F7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('raihan-theme');
+          var isDark = saved === 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('dark', isDark);
+          root.style.backgroundColor = isDark ? '#080C17' : '#EEF2F7';
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute('content', isDark ? '#080C17' : '#EEF2F7');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-paper text-ink antialiased selection:bg-navy selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
